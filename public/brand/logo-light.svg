@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 44" fill="none" role="img" aria-label="Yukti Intelligence">
+  <rect x="2" y="2" width="40" height="40" rx="10" fill="#10243D" stroke="#274770" stroke-width="1" />
+  <path
+    d="M13 12.5L22 23.5V33"
+    stroke="#FFFFFF"
+    stroke-width="3.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M31 12.5L22 23.5"
+    stroke="#3478F6"
+    stroke-width="3.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="31" cy="12.5" r="2.75" fill="#53C9ED" />
+  <text
+    x="54"
+    y="23"
+    fill="#FFFFFF"
+    font-family="Manrope, system-ui, -apple-system, sans-serif"
+    font-size="18"
+    font-weight="800"
+    letter-spacing="-0.02em"
+  >Yukti</text>
+  <text
+    x="54"
+    y="37"
+    fill="#94A3B8"
+    font-family="DM Sans, system-ui, -apple-system, sans-serif"
+    font-size="10.5"
+    font-weight="600"
+    letter-spacing="0.22em"
+  >INTELLIGENCE</text>
+</svg>
